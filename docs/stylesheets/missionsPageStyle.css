@@ -79,7 +79,7 @@
 #mission_threatsFrame {
     /* background-color: var(--colors-mission-box); */
     width: 100vw;
-    padding: 2vw 0px 2vw 0px;
+    padding: 2vw 0px 5vw 0px;
     display: flex;
     gap: 16px;
     overflow-x: auto;
@@ -109,6 +109,11 @@
 
 .mission_threatsText {
     width: 80%;
+    margin: 8vw 0vw 8vw 0vw;
+    color: var(--colors-text);
+    font-size: max(1.6vw, 0.8rem); /*max(2vw, 14px)*/
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: normal;
 }
 
 

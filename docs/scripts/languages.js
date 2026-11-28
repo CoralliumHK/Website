@@ -61,14 +61,14 @@ textContents = {
 
     mission_threatsTextAcid: [
         "Ocean acidification reduces the rate at which corals deposit their calcium carbonate (aragonite) skeletons, driven by the increased difficulty for coral to regulate internal pH. When pH drops under 7.8, aragonite deposition becomes too slow and bioerosion breaks coral reefs faster than they can regrow.",
-        "",
-        ""
+        "海洋酸化會降低珊瑚沉積碳酸鈣（文石）骨骼的速率，其驅動因素是珊瑚調節內部pH的難度增加。當pH降至7.8以下時，文石沉積變得過於緩慢，而生物侵蝕破壞珊瑚礁的速度會超過珊瑚礁重新生長的速度。",
+        "海洋酸化会降低珊瑚沉积碳酸钙（文石）骨骼的速率，其驱动因素是珊瑚调节内部pH的难度增加。当pH降至7.8以下时，文石沉积变得过于缓慢，而生物侵蚀破坏珊瑚礁的速度会超过珊瑚礁重新生长的速度。"
     ],
 
     mission_threatsTextOverfishing: [
         "Overfishing damages reefs by removing fish that control algae and urchin populations, indirectly causing algal overgrowth or urchin barrens. Destructive fishing practices like bottom trawling physically crush and uproot coral, flattening coral reefs and killing up to 90% of the colonies.",
-        "海洋酸化會降低珊瑚沉積碳酸鈣（文石）骨骼的速率，其驅動因素是珊瑚調節內部pH的難度增加。當pH降至7.8以下時，文石沉積變得過於緩慢，而生物侵蝕破壞珊瑚礁的速度會超過珊瑚礁重新生長的速度。",
-        "海洋酸化会降低珊瑚沉积碳酸钙（文石）骨骼的速率，其驱动因素是珊瑚调节内部pH的难度增加。当pH降至7.8以下时，文石沉积变得过于缓慢，而生物侵蚀破坏珊瑚礁的速度会超过珊瑚礁重新生长的速度。"
+        "過度捕撈會通過移除控制藻類和海膽種羣的魚類來破壞珊瑚礁，間接導致藻類過度生長或形成海膽荒漠。底拖網等破壞性捕撈方式會物理性壓碎和連根拔起珊瑚，使珊瑚礁被夷平，並可殺死高達90%的珊瑚羣體。",
+        "过度捕捞会通过移除控制藻类和海胆种群的鱼类来破坏珊瑚礁，间接导致藻类过度生长或形成海胆荒漠。底拖网等破坏性捕捞方式会物理性压碎和连根拔起珊瑚，使珊瑚礁被夷平，并可杀死高达90%的珊瑚群体。"
     ],
 
     mission_threatsTextPollution: [
