@@ -75,6 +75,43 @@
     /* margin: 2vw 1vw; */
 }
 
+
+#mission_threatsFrame {
+    /* background-color: var(--colors-mission-box); */
+    width: 100vw;
+    padding: 2vw 0px 2vw 0px;
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-behavior: auto;
+    scroll-snap-type: x mandatory;
+    padding-inline: calc(50% - 40vw);
+    box-sizing: border-box;
+}
+
+.mission_threatsImgBox {
+    flex-shrink: 0; /* Prevents images from squishing to fit the screen */
+    object-fit: cover; /* Keeps aspect ratio clean without distortion */
+    scroll-snap-align: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80vw;
+    aspect-ratio: 2;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0vw 2vw 0vw 2vw;
+    background-color: var(--colors-mission-threats-image-tint);
+    background-blend-mode: overlay;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
+}
+
+.mission_threatsText {
+    width: 80%;
+}
+
+
 #mission_mainContent2Box {
     width: 70vw;
     aspect-ratio: 1.25;
@@ -83,6 +120,7 @@
     border-radius: 5vw;
     padding: 5vw 5vw 5vw 5vw;
     margin-bottom: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
 }
 
 #mission_mainContent2Image {

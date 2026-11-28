@@ -7,11 +7,12 @@
     --colors-text: light-dark(#000000, #ffffff);
     --colors-mission-statement: light-dark(#ffffff, #404040);
     --colors-mission-box: light-dark(#ffffff, #404040);
-    --colors-mission-box-buttons: light-dark(#dddddd, #484c56);
+    --colors-mission-box-buttons: light-dark(#dddddd, #686869);
     --colors-mission-box-buttons-selected: light-dark(#808080, #505050);
     --colors-memberlist-background: light-dark(#ffffff, #121212);
     --colors-memberlist-box: light-dark(#b7cdd7, #323232);
     --colors-news-main: light-dark(#f0f8ff, #323232);
     --colors-recruitment-subpage-background: light-dark(#ffffff, #2a2e37);
-    --colors-recruitment-subpage-buttons-frame: light-dark(#c3c3c3, #383838);
+    --colors-recruitment-subpage-buttons-frame: light-dark(#c3c3c3, #15181f);
+    --colors-mission-threats-image-tint: light-dark(#ffffffa0, #00000080);
 }

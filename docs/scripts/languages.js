@@ -47,6 +47,36 @@ textContents = {
         "通过珊瑚培育及支持珊瑚分发的合法渠道，促进香港珊瑚物种的保育与保护。"
     ],
 
+    mission_threatsHeading: [
+        "Threats to marine wildlife",
+        "海洋生物面臨的威脅",
+        "海洋生物面临的威胁"
+    ],
+
+    mission_threatsTextAlgae: [
+        "Phytoplankton blooms harm corals through light deprivation, reducing the photosynthesis of the symbiotic algae (zooxanthellae) which corals rely on for energy. Phytoplankton blooms also consume large amounts of dissolved oxygen during decomposition, suffocating the coral.",
+        "浮游植物藻華通過遮光危害珊瑚，降低珊瑚所依賴的共生藻（蟲黃藻）的光合作用，而珊瑚需要這些共生藻提供能量。浮游植物藻華在分解過程中還會消耗大量溶解氧，使珊瑚窒息。",
+        "浮游植物藻华通过遮光危害珊瑚，降低珊瑚所依赖的共生藻（虫黄藻）的光合作用，而珊瑚需要这些共生藻提供能量。浮游植物藻华在分解过程中还会消耗大量溶解氧，使珊瑚窒息。"
+    ],
+
+    mission_threatsTextAcid: [
+        "Ocean acidification reduces the rate at which corals deposit their calcium carbonate (aragonite) skeletons, driven by the increased difficulty for coral to regulate internal pH. When pH drops under 7.8, aragonite deposition becomes too slow and bioerosion breaks coral reefs faster than they can regrow.",
+        "",
+        ""
+    ],
+
+    mission_threatsTextOverfishing: [
+        "Overfishing damages reefs by removing fish that control algae and urchin populations, indirectly causing algal overgrowth or urchin barrens. Destructive fishing practices like bottom trawling physically crush and uproot coral, flattening coral reefs and killing up to 90% of the colonies.",
+        "海洋酸化會降低珊瑚沉積碳酸鈣（文石）骨骼的速率，其驅動因素是珊瑚調節內部pH的難度增加。當pH降至7.8以下時，文石沉積變得過於緩慢，而生物侵蝕破壞珊瑚礁的速度會超過珊瑚礁重新生長的速度。",
+        "海洋酸化会降低珊瑚沉积碳酸钙（文石）骨骼的速率，其驱动因素是珊瑚调节内部pH的难度增加。当pH降至7.8以下时，文石沉积变得过于缓慢，而生物侵蚀破坏珊瑚礁的速度会超过珊瑚礁重新生长的速度。"
+    ],
+
+    mission_threatsTextPollution: [
+        "Sediments in polluted runoff cloud the water, impairing photosynthesis, and adhere to coral eggs, causing them to sink rather than float to the surface where fertilisation normally occurs. Fertiliser runoff adds excess nitrogen and phosphorus, fueling algal blooms. Herbicides, heavy metals, and other toxic pollutants also directly poison coral.",
+        "污染徑流中的沉積物使水體渾濁，損害光合作用，並附着在珊瑚卵上，使其下沉而無法漂浮到通常發生受精的水面。肥料徑流帶來過量的氮和磷，助長藻華。除草劑、重金屬和其他有毒污染物也直接毒害珊瑚。",
+        "污染径流中的沉积物使水体浑浊，损害光合作用，并附着在珊瑚卵上，使其下沉而无法漂浮到通常发生受精的水面。肥料径流带来过量的氮和磷，助长藻华。除草剂、重金属和其他有毒污染物也直接毒害珊瑚。"
+    ],
+
     mission_mainContent2Heading: [
         "Our approaches",
         "我們的策略",

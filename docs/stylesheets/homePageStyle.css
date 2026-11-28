@@ -34,11 +34,19 @@
 }
 
 .home_imageR {
+    width: 95%;
+    height: 90%;
+    margin: auto 0 auto auto;
     border-radius: 999px 0px 0px 999px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
 }
 
 .home_imageL {
+    width: 95%;
+    height: 90%;
     border-radius: 0px 999px 999px 0px;
+    margin: auto auto auto 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
 }
 
 .home_mainContentTextFrame {
@@ -49,12 +57,15 @@
 }
 
 @media (max-width: 600px) {
-    .home_mainContentFrameL {
+    .home_mainContentFrameL, .home_mainContentFrameR {
         flex-direction: column;
+        margin: 0px;
     }
 
-    .home_mainContentFrameR {
-        flex-direction: column;
+    .home_imageL, .home_imageR {
+        width: 90%;
+        margin: auto;
+        border-radius: 0px;
     }
 
     .home_mainContentTextFrame {
@@ -67,10 +78,6 @@
         width: 100%;
         aspect-ratio: 1.5;
         order: 1;
-    }
-
-    .home_imageL, .home_imageR {
-    border-radius: 0px 0px 0px 0px;
     }
 }
 
