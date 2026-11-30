@@ -98,6 +98,13 @@ textContents = {
         "背景介紹",
         "背景介绍"
     ],
+
+    home_mediaLinksTitle: [
+        "Contact us",
+        "聯繫我們",
+        "联系我们"
+    ],
+
     home_mainContent1Text2: [
         "Since 2019 (under Fish Tank club), the CCDD fish tank has run nonstop to grow coral and sustain a miniature marine ecosystem, which also includes multiple species of starfish, sea urchins, clownfish, cardinalfish, abalones, sea snails, and shrimp.",
         "自2019年以來（隸屬於Fish Tank俱樂部），CCDD魚缸一直不間斷運行，用於培育珊瑚並維持一個微型海洋生態系統；該生態系統還包括多種海星、海膽、小丑魚、天竺鯛、鮑魚、海螺和蝦。",
@@ -249,7 +256,7 @@ textContents = {
     recruitment_signupEmailText: [
         "If you have any questions about signing up, please contact Kaden Ling (Head of Corallium) via email below. Alternatively, please contact Natalie Wong or Kerry Ren:",
         "如果您對報名參與社團有任何疑問，請透過下方電子郵件聯絡 Kaden Ling（Corallium 負責人）。您也可以聯絡 Natalie Wong 或 Kerry Ren：",
-        "?"
+        "如果您对报名参与社团有任何疑问，请透过下方电子邮件联络 Kaden Ling（Corallium 负责人）。您也可以联络 Natalie Wong 或 Kerry Ren："
     ],
 
     recruitment_heading2:[
@@ -302,15 +309,6 @@ function configclick_lang() {
     generateNewsArticles()
     homeclick_fishFactsScroll(0);
     missionclick_BoxScroll(0);
-
-    // const textObj = document.getElementById("news_temporaryNewsText");
-    // if (languageMode == LANG_EN) {
-    //     textObj.innerText = newsTextEnglish;
-    // } else if (languageMode == LANG_TRADCH) {
-    //     textObj.innerText = newsTextTradChinese;
-    // } else if (languageMode == LANG_SIMPCH) {
-    //     textObj.innerText = newsTextSimpChinese;
-    // }
 }
 
 window.addEventListener("DOMContentLoaded", () => {

@@ -20,6 +20,7 @@
     width: 80vw;
     margin: auto;
     border-radius: 2vw 2vw 0px 0px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
 }
 
 #recruitment_subpageContentFrame {
@@ -30,6 +31,7 @@
     padding: 10px 10px 10px 10px;
     box-sizing: border-box;
     border-radius: 0vw 0vw 2vw 2vw;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
 }
 
 .recruitment_subpageButton {

@@ -8,7 +8,7 @@ function generateNewsArticles() {
         const entry = newsText[entryId];
         
         newsFrameHtml += "<div class=\"news_entryBox\">";
-        newsFrameHtml += "<div class=\"news_entryDate\"><p class=\"news_dateText default_text\">";
+        newsFrameHtml += "<div class=\"news_entryDate\"><p class=\"news_dateText small_text\">";
         newsFrameHtml += entry.date;
         newsFrameHtml += "</p></div><h2 class=\"news_titleText title_text_2\">";
         if (languageMode == LANG_EN) {
@@ -26,7 +26,11 @@ function generateNewsArticles() {
         } else if (languageMode == LANG_SIMPCH) {
             newsFrameHtml += entry.text.simpChinese;
         }
-        newsFrameHtml += "</p></div>";
+        newsFrameHtml += "</p>";
+        if (entry.instagram != null) {
+            newsFrameHtml += "<div style=\"width: 50%; margin: auto; display: flex; justify-content: center;\">" + entry.instagram + "</div>";
+        }
+        newsFrameHtml += "</div>";
     }
     newsFrame.innerHTML = newsFrameHtml;
 }

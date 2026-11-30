@@ -99,13 +99,13 @@
     align-items: stretch;
 }
 
-#home_imagesRow {
+/* #home_imagesRow {
     width: 100%;
     display: flex;
     flex-direction: row;
-}
+} */
 
-.home_imagesRowImage {
+/* .home_imagesRowImage {
     position: relative;
     top: 0px;
     margin: 0px;
@@ -113,6 +113,26 @@
     aspect-ratio: 0.8;
     object-fit: cover;
     float: left;
+} */
+
+#home_mediaLinks {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two equal columns */
+    gap: 10vw;
+    background-color: var(--colors-home-media-links);
+    width: 100vw;
+    padding: 0px 5vw 0px 5vw;
+    box-sizing: border-box;
+}
+
+.home_mediaLinkBox {
+    padding: 0px 0px 20px 0px;
+}
+
+.home_mediaLinkSvg {
+    height: 4rem;
+    margin: auto;
+    display: block;
 }
 
 #home_fishFactsFrame {

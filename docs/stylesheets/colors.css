@@ -6,6 +6,7 @@
     --colors-background: light-dark(#d3e4ed, #202020);
     --colors-text: light-dark(#000000, #ffffff);
     --colors-mission-statement: light-dark(#ffffff, #404040);
+    --colors-home-media-links: light-dark(#ffffff, #404040);
     --colors-mission-box: light-dark(#ffffff, #404040);
     --colors-mission-box-buttons: light-dark(#dddddd, #686869);
     --colors-mission-box-buttons-selected: light-dark(#808080, #505050);

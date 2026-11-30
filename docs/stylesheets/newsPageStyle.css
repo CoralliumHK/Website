@@ -17,10 +17,11 @@
     position: relative;
     margin: 10px 0 35px 0;
     width: 85vw;
-    padding: 5px 0px 10px 0px;
+    padding: 10px 0px 10px 0px;
     background-color: var(--colors-news-main);
     /* width: 90%; */
     border: 20px;
+    border-radius: 10px;
 }
 
 .news_entryDate {
@@ -29,7 +30,7 @@
 }
 
 .news_dateText {
-    margin: 15px;
+    margin: 0px 0px 0px 10px;
 }
 
 .news_titleText {
@@ -37,5 +38,5 @@
 }
 
 .news_mainText {
-    margin: 15px 10px 0px 10px;
+    margin: 0px 10px 0px 10px;
 }

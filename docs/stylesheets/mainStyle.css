@@ -167,6 +167,13 @@ input[type="reset"] {
     display: none;
 }
 
+.small_text {
+    color: var(--colors-text);
+    font-size: max(1.2vw, 0.8rem); /*max(2vw, 14px)*/
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: normal;
+}
+
 .default_text {
     color: var(--colors-text);
     font-size: max(1.6vw, 1rem); /*max(2vw, 14px)*/
