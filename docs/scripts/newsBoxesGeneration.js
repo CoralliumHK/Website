@@ -28,7 +28,7 @@ function generateNewsArticles() {
         }
         newsFrameHtml += "</p>";
         if (entry.instagram != null) {
-            newsFrameHtml += "<div style=\"width: 50%; margin: auto; display: flex; justify-content: center;\">" + entry.instagram + "</div>";
+            newsFrameHtml += "<div style=\"min-width: 50% !important; max-width: 90% !important; margin: auto; display: flex; justify-content: center;\">" + entry.instagram + "</div>";
         }
         newsFrameHtml += "</div>";
     }
