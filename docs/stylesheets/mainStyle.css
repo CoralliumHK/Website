@@ -89,7 +89,9 @@ input[type="reset"] {
     z-index: 101;
     position: relative;
     padding: 0;
-    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     height: 70%;
     width: 70%;
     background-color: var(--colors-navbar-buttons);
