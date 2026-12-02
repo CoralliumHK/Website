@@ -1,0 +1,129 @@
+<!-- Let's just keep this for future use cases -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Admin Login | Corallium YCIS</title>
+    <style>
+        :root {
+            color-scheme: light dark;
+            --colors-navbar: light-dark(#c8dee9, #262626);
+            --colors-background: light-dark(#d3e4ed, #202020);
+            --colors-text: light-dark(#000000, #ffffff);
+            --colors-card: light-dark(#ffffff, #2a2e37);
+            --colors-accent: light-dark(#e75d36, #d03e7c);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            padding: 32px 20px;
+            display: grid;
+            place-items: center;
+            background: var(--colors-background);
+            color: var(--colors-text);
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .login-card {
+            width: min(100%, 420px);
+            padding: 40px;
+            border-radius: 20px;
+            background: var(--colors-card);
+            box-shadow: 0 16px 48px #16384a24;
+        }
+
+        .brand {
+            display: block;
+            width: min(180px, 65%);
+            height: auto;
+            margin: 0 auto 28px;
+        }
+
+        h1 {
+            margin: 0;
+            text-align: center;
+            font-size: 26px;
+        }
+
+        .intro {
+            margin: 10px 0 28px;
+            text-align: center;
+            line-height: 1.5;
+            opacity: 0.75;
+        }
+
+        label {
+            display: block;
+            margin: 18px 0 8px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            min-height: 48px;
+            padding: 12px 14px;
+            border: 1px solid light-dark(#a9bdc7, #555b66);
+            border-radius: 8px;
+            background: var(--colors-background);
+            color: var(--colors-text);
+            font: inherit;
+        }
+
+        input:focus-visible {
+            outline: 3px solid var(--colors-accent);
+            outline-offset: 2px;
+        }
+
+        button {
+            width: 100%;
+            min-height: 48px;
+            margin-top: 26px;
+            border: 0;
+            border-radius: 999px;
+            background: var(--colors-accent);
+            color: #ffffff;
+            font: bold 16px Verdana, Geneva, Tahoma, sans-serif;
+            cursor: pointer;
+        }
+
+        .back-link {
+            display: block;
+            margin-top: 24px;
+            color: var(--colors-text);
+            text-align: center;
+            font-size: 14px;
+        }
+
+        @media (max-width: 480px) {
+            .login-card {
+                padding: 32px 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="login-card">
+        <img class="brand" src="docs/media/homePage/coralliumLogo.jpg" alt="Corallium">
+        <h1>Admin login</h1>
+        <p class="intro">Sign in to access the Corallium admin area.</p>
+        <form method="post">
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" autocomplete="username" required>
+
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" required>
+
+            <button type="submit">Sign in</button>
+        </form>
+        <a class="back-link" href="index.html">Back to Corallium</a>
+    </main>
+</body>
+</html>
