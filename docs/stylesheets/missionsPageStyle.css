@@ -64,7 +64,7 @@
 #mission_mainContent1Text {
     text-align: center;
     font-size: max(2vw, 1.25rem); /*max(2vw, 14px)*/
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: var(--fonts-sans-serif);
     font-weight: normal;
 }
 
@@ -112,7 +112,7 @@
     margin: 8vw 0vw 8vw 0vw;
     color: var(--colors-text);
     font-size: max(1.6vw, 0.8rem); /*max(2vw, 14px)*/
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: var(--fonts-sans-serif);
     font-weight: normal;
 }
 
@@ -147,7 +147,7 @@
     text-align: center;
     border-width: 0px;
     font-size: 3vw;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: var(--fonts-sans-serif);
     white-space: nowrap;
     overflow: hidden;
     padding: 0px;
@@ -162,7 +162,7 @@
     text-align: center;
     border-width: 0px;
     font-size: 3vw;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: var(--fonts-sans-serif);
     white-space: nowrap;
     overflow: hidden;
     padding: 0px;

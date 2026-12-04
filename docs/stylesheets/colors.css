@@ -16,4 +16,6 @@
     --colors-recruitment-subpage-background: light-dark(#ffffff, #2a2e37);
     --colors-recruitment-subpage-buttons-frame: light-dark(#c3c3c3, #15181f);
     --colors-mission-threats-image-tint: light-dark(#ffffffa0, #00000080);
+
+    --fonts-sans-serif: Verdana, Geneva, Tahoma, sans-serif;
 }

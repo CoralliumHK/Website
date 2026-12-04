@@ -40,7 +40,7 @@
 .leader_name {
     color: var(--colors-text);
     font-size: max(1.6vw, 1rem);
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: var(--fonts-sans-serif);
     font-weight: bold;
     margin: 5px 0 0 0;
     /* transition: color 0.3s ease; */
@@ -120,7 +120,7 @@
 
 .departmentTitles {
     font-size: max(2.2vw, 1.2rem);
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: var(--fonts-sans-serif);
     font-weight: bold;
     margin-bottom: 15px;
     position: relative;
@@ -142,7 +142,7 @@
 
 .departmentText {
     font-size: max(1.6vw, 1rem);
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: var(--fonts-sans-serif);
     font-weight: normal;
     margin: 0;
     /* transition: all 0.2s ease; */
