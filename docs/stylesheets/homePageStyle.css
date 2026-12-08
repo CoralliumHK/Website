@@ -53,7 +53,10 @@
     position: relative;
     width: 50%;
     margin: 0px 5% 0px 5%;
+    min-height: 20vw;
     flex: 0 0 auto;
+    padding: auto;
+    align-content: center;
 }
 
 @media (max-width: 600px) {
@@ -85,8 +88,8 @@
     display: flex;
     width: 100vw;
     margin: 10px 0px 10px 0vw;
-    /* grid-template-columns: 60% 35%;
-    column-gap: 5%; */
+    grid-template-columns: 60% 35%;
+    column-gap: 5%;
     align-items: stretch;
 }
 
@@ -94,8 +97,8 @@
     display: flex;
     width: 100vw;
     margin: 10px 0vw 20px 0px;
-    /* grid-template-columns: 35% 60%;
-    column-gap: 5%; */
+    grid-template-columns: 35% 60%;
+    column-gap: 5%;
     align-items: stretch;
 }
 
