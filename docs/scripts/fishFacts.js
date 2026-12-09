@@ -1,10 +1,10 @@
-const leftButton = document.getElementById("home_fishFactsLeftButton");
-const rightButton = document.getElementById("home_fishFactsRightButton");
-const textBox = document.getElementById("home_fishFactsText");
-const pageIdDisplay = document.getElementById("home_fishFactsPageId");
+const leftButton = document.getElementById("mission_fishFactsLeftButton");
+const rightButton = document.getElementById("mission_fishFactsRightButton");
+const textBox = document.getElementById("mission_fishFactsText");
+const pageIdDisplay = document.getElementById("mission_fishFactsPageId");
 
 let currentTextId = 0;
-function homeclick_fishFactsScroll(pages) {
+function missionclick_fishFactsScroll(pages) {
     currentTextId += pages;
     while (currentTextId < 0) {
         currentTextId += fishFactsText.length;
@@ -42,7 +42,7 @@ const fishFactsText = [
 ]
 
 window.addEventListener("DOMContentLoaded", () => {
-    homeclick_fishFactsScroll(Math.floor(Date.now()));
+    missionclick_fishFactsScroll(Math.floor(Date.now()));
 
     if (! isMobileDevice()) {
         leftButton.addEventListener("mouseenter", () => {

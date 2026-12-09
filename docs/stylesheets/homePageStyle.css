@@ -14,7 +14,7 @@
     width: 70%;
     margin-top: 5vw;
     margin-bottom: 5vw;
-    border-radius: 10vw;
+    /* border-radius: 10vw; */
 }
 
 .home_mainContentImage {
@@ -37,14 +37,14 @@
     width: 95%;
     height: 90%;
     margin: auto 0 auto auto;
-    border-radius: 999px 0px 0px 999px;
+    border-radius: 50px 0px 0px 50px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
 }
 
 .home_imageL {
     width: 95%;
     height: 90%;
-    border-radius: 0px 999px 999px 0px;
+    border-radius: 0px 50px 50px 0px;
     margin: auto auto auto 0;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
 }
@@ -137,35 +137,6 @@
     margin: auto;
     display: block;
 }
-
-#home_fishFactsFrame {
-    position: relative;
-    display: grid;
-    justify-content: center;
-    align-items: center;
-    grid-template-columns: 8% 74% 8%;
-    width: 100%;
-}
-
-#home_fishFactsHeading {
-    text-align: center;
-}
-
-#home_fishFactsText {
-    position: relative;
-    padding: 0% 5% 0% 5%;
-}
-
-.home_fishFactsScrollButton {
-    position: relative;
-    display: block;
-    aspect-ratio: 1;
-    border-radius: 50%;
-    border-width: 0px;
-    font-size: 3vw;
-    background-color: var(--colors-navbar-buttons);
-}
-
 
 #home_mainContent2Heading {
     text-align: center;

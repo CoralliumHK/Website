@@ -169,3 +169,31 @@
     border-radius: 999px;
     appearance: none;
 }
+
+#mission_fishFactsFrame {
+    position: relative;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 8% 74% 8%;
+    width: 100%;
+}
+
+#mission_fishFactsHeading {
+    text-align: center;
+}
+
+#mission_fishFactsText {
+    position: relative;
+    padding: 0% 5% 0% 5%;
+}
+
+.mission_fishFactsScrollButton {
+    position: relative;
+    display: block;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border-width: 0px;
+    font-size: 3vw;
+    background-color: var(--colors-navbar-buttons);
+}

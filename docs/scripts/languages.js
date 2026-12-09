@@ -133,7 +133,7 @@ textContents = {
         "我们社团分为五个部门：鱼缸与珊瑚缸管理、公共关系（公关）、财务与会计、艺术设计、网站开发。由于珊瑚的属性特殊，需要严谨的照料。因此我们需要大量成员进行持续监测，以确保珊瑚处于健康状态。"
     ],
 
-    home_fishFactsHeading: [
+    mission_fishFactsHeading: [
         "Fish Facts",
         "魚類知識",
         "鱼类知识"
@@ -307,7 +307,7 @@ function configclick_lang() {
 
     //update fish facts, language is automatic when updated
     generateNewsArticles()
-    homeclick_fishFactsScroll(0);
+    missionclick_fishFactsScroll(0);
     missionclick_BoxScroll(0);
 }
 
