@@ -1,17 +1,18 @@
 #recruitment_topPhotoFrame {
-    position: relative;
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
 }
 
 .recruitment_topPhoto {
-    position: relative;
-    top: 0px;
-    margin: 0px;
-    width: 33.333%;
-    float: left;
+    width: 100%;
+    height: clamp(150px, 38vw, 52vh);
+    object-fit: cover;
+    display: block;
 }
 
 #recruitment_mainContent1 {
-    position: relative;
+    width: var(--content-width);
+    margin: 2rem auto 1rem;
     text-align: center;
 }

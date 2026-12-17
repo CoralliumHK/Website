@@ -1,42 +1,47 @@
 #news_temporaryNewsText {
-    position: relative;
+    width: var(--content-width);
+    margin: 1rem auto;
 }
 
-#page_news {
-    margin: 20px auto;
-    width: 85vw;
-    overflow: auto;
-    font-size: larger;
+#news_title {
+    width: var(--content-width);
+    margin: 2rem auto 1.5rem;
+    text-align: center;
 }
 
-#news_dataFrame {
-    position: relative;
-    background-color: cyan;
+#news_contentFrame {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
 }
 
 .news_entryBox {
-    position: relative;
-    margin: 10px auto;
-    background-color: aliceblue;
-    width: 90%;
-    border: 20px;
+    width: 100%;
+    max-width: 56rem;
+    margin: 0 auto;
+    background-color: light-dark(aliceblue, #333842);
+    border-radius: var(--card-radius);
+    overflow: hidden;
 }
 
 .news_entryDate {
-    position: relative;
-    top: 0px;
     width: 100%;
-    background-color: rgb(198, 202, 128);
+    padding: 0.65rem 1.25rem;
+    background-color: light-dark(rgb(198, 202, 128), #4b5230);
 }
 
 .news_dateText {
-    text-indent: 10px;
+    margin: 0;
+    text-indent: 0;
 }
 
 .news_titleText {
+    margin: 1rem 1.25rem 0.5rem;
     text-align: center;
 }
 
 .news_mainText {
-    padding: 15px;
+    margin: 0;
+    padding: 0.5rem 1.25rem 1.25rem;
+    overflow-wrap: break-word;
 }

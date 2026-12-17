@@ -206,10 +206,13 @@ function configclick_lang() {
 
     if (languageMode == LANG_EN) {
         langButton.innerText = "EN";
+        document.documentElement.lang = "en";
     } else if (languageMode == LANG_TRADCH) {
         langButton.innerText = "繁";
+        document.documentElement.lang = "zh-Hant";
     } else if (languageMode == LANG_SIMPCH) {
         langButton.innerText = "简";
+        document.documentElement.lang = "zh-Hans";
     }
 
     //news text, treat this separately,

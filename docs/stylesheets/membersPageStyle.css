@@ -3,38 +3,77 @@
 }
 
 #membersimg {
-    position: relative;
+    display: block;
     width: 100%;
+    max-width: min(100%, calc(68vh * 2.733));
+    height: auto;
+    margin: 0 auto;
+}
+
+#members_photoSubheading {
+    width: var(--content-width);
+    margin: 0.85rem auto 1.75rem;
+}
+
+#members_leadershipList {
+    width: var(--content-width);
+    margin: 0 auto 2.25rem;
+}
+
+#members_leadershipList h1,
+#members_leadershipList h2 {
+    margin: 1.25rem 0 0.25rem;
+}
+
+#members_leadershipList p {
+    margin: 0 0 0.75rem;
+}
+
+#members_membersHeading {
+    margin-top: 2.5rem;
 }
 
 #departments_frame {
-    position: relative;
     width: 100%;
-    flex-wrap: wrap;
-    background-color: #ffffff;/* light-dark(#cee8fb, #505050); */
-    margin: auto;
+    padding: 2rem max(4%, 1rem);
+    background-color: light-dark(#ffffff, #2b2b2b);
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    align-items: center;
+    align-items: stretch;
+    gap: 1.25rem;
 }
 
 .departmentmemberslist {
-    position: relative;
-    vertical-align: middle;
-    width: 240px;
-    height: 380px;
-    margin: 10px;
+    flex: 0 1 16.5rem;
+    min-height: 20rem;
+    height: auto;
+    margin: 0;
+    padding: 1.25rem 1rem;
+    border-radius: var(--card-radius);
     background-color: light-dark(#cee8fb, #606060);
 }
 
+@media (max-width: 560px) {
+    .departmentmemberslist {
+        flex: 1 1 100%;
+        max-width: 24rem;
+        min-height: 0;
+    }
+}
+
 .departmentTitles {
-    font-size: 20px;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.3;
+    margin: 0 0 0.85rem;
+    font-family: inherit;
     font-weight: bold;
 }
 
 .departmentText {
-    font-size: 16px;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1rem;
+    line-height: 1.45;
+    margin: 0.4rem 0;
+    font-family: inherit;
     font-weight: normal;
 }

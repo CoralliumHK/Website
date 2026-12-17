@@ -1,77 +1,139 @@
 #home_topBackgroundFrame {
-    padding: 10px;
+    width: 100%;
+    min-height: 15rem;
+    height: min(75.5vw, calc(88vh - var(--topbar-height)));
+    height: min(75.5vw, calc(88dvh - var(--topbar-height)));
+    padding: 1.25rem 1rem min(14vw, 24vh);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
     text-align: center;
-    /* background-color: #98264a; */
     color: #ffffff;
     background-image: url(homeBackground.png);
-    background-size: 100% auto;
+    background-size: cover;
+    background-position: center bottom;
     background-repeat: no-repeat;
-    aspect-ratio: 1.32;
+}
+
+#home_schoolHeading {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: bold;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
 }
 
 #home_pageHeadingImg {
-    position: relative;
-    width: 70%;
-    margin-top: 5vw;
-    margin-bottom: 5vw;
-    border-radius: 10vw;
+    width: min(76%, 42rem);
+    max-height: 62%;
+    height: auto;
+    object-fit: contain;
+    margin: 0;
+    border-radius: clamp(1rem, 4vw, 4rem);
 }
 
-/* #home_coralTransition {
-    position: relative;
-    width: 100%;
-    height: 20vw;
-} */
-
-/* #home_mainContentBackgroundFrame {
-    position: relative;
-    background-color: #b0c0e8;
-} */
- 
-#home_mainContent1Image {
-    position: relative;
-    float: right;
-    width: 30%;
-    margin: 2vw 1vw;
-}
-
-#home_mainContent2TopImage {
-    position: relative;
-    width: 100%;
-    margin: 1vw 0vw;
-}
-
-#home_mainContent2BottomImage {
-    position: relative;
-    width: 100%;
-    margin: 1vw 0vw;
-}
-
-#home_mainContent2ImagesFrame {
-    position: relative;
-    float: left;
-    width: 40%;
-    margin: 2vw 1vw;
-}
-
-#home_mainContent3Image {
-    position: relative;
-    float: top;
-    width: 100%;
-    height: 20vw;
-    vertical-align: auto;
-}
-
-#home_mainContent3TextFrame {
-    position: relative;
-    margin: auto;
-    display: flex;
-    justify-content: center;
+#home_mainContent1 {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 2.25rem;
     align-items: center;
 }
 
+#home_mainContent1 .content_text_col {
+    order: 1;
+}
+
+#home_mainContent1Image {
+    order: 2;
+    width: 100%;
+    border-radius: var(--card-radius);
+    display: block;
+}
+
+#home_mainContent2 {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 2.25rem;
+    align-items: center;
+}
+
+#home_mainContent2ImagesFrame {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+}
+
+#home_mainContent2TopImage,
+#home_mainContent2BottomImage {
+    width: 100%;
+    border-radius: var(--card-radius);
+    display: block;
+}
+
+#home_mainContent1 .content_text_col > :first-child,
+#home_mainContent2 .content_text_col > :first-child {
+    margin-top: 0;
+}
+
+#home_mainContent1 .content_text_col > :last-child,
+#home_mainContent2 .content_text_col > :last-child {
+    margin-bottom: 0;
+}
+
+#home_mainContent3Image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 6;
+    object-fit: cover;
+    border-radius: var(--card-radius);
+}
+
+#home_mainContent3TextFrame {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.25rem;
+    margin-top: 1.5rem;
+    align-items: start;
+}
+
 .home_mainContent3Text {
-    position: relative;
-    width: 45%;
-    margin: 3%;
+    width: 100%;
+    margin: 0;
+}
+
+@media (max-width: 767px) {
+    #home_mainContent1,
+    #home_mainContent2 {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    #home_mainContent1 .content_text_col,
+    #home_mainContent2 .content_text_col {
+        order: 1;
+    }
+
+    #home_mainContent1Image {
+        order: 2;
+        max-width: 20rem;
+        margin: 0 auto;
+    }
+
+    #home_mainContent2ImagesFrame {
+        order: 2;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.75rem;
+    }
+
+    #home_mainContent3Image {
+        aspect-ratio: 16 / 9;
+    }
+
+    #home_mainContent3TextFrame {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
 }

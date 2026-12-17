@@ -1,32 +1,119 @@
 .mission_mainHeadings {
-    position: relative;
+    width: var(--content-width);
+    margin: 2rem auto 1rem;
     text-align: center;
 }
 
+#mission_mainContent1 {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 2.25rem;
+    align-items: center;
+}
+
+#mission_mainContent1 .content_text_col {
+    order: 1;
+}
+
+#mission_mainContent1 .content_text_col > :first-child {
+    margin-top: 0;
+}
+
+#mission_mainContent1 .content_text_col > :last-child {
+    margin-bottom: 0;
+}
+
 #mission_mainContent1Image {
-    position: relative;
-    float: right;
-    width: 30%;
-    margin: 2vw 1vw;
+    order: 2;
+    width: 100%;
+    max-height: 26rem;
+    object-fit: cover;
+    border-radius: var(--card-radius);
+    display: block;
 }
 
-#mission_mainContent2Image1 {
-    position: relative;
-    float: right;
-    width: 40%;
-    margin: 2vw 1vw;
+#mission_mainContent2 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    align-items: start;
 }
 
-#mission_mainContent2Image2 {
-    position: relative;
-    float: right;
-    width: 40%;
-    margin: 2vw 1vw;
+.mission_approachCard {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
 }
 
-#mission_mainContent2Image3 {
-    position: relative;
-    float: right;
-    width: 40%;
-    margin: 2vw 1vw;
+.mission_approachCard > h2 {
+    margin: 0;
+    text-align: center;
+}
+
+.mission_approachCard > img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: var(--card-radius);
+    display: block;
+}
+
+.mission_approachCard > p {
+    margin: 0;
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+    #mission_mainContent2 {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .mission_approachCard {
+        display: grid;
+        grid-template-columns: 1.3fr 1fr;
+        gap: 0.75rem 1.5rem;
+        align-items: center;
+    }
+
+    .mission_approachCard > h2 {
+        grid-column: 1;
+        grid-row: 1;
+        text-align: left;
+        align-self: end;
+    }
+
+    .mission_approachCard > p {
+        grid-column: 1;
+        grid-row: 2;
+        align-self: start;
+    }
+
+    .mission_approachCard > img {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+    }
+}
+
+@media (max-width: 767px) {
+    #mission_mainContent1 {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    #mission_mainContent1 .content_text_col {
+        order: 1;
+    }
+
+    #mission_mainContent1Image {
+        order: 2;
+        max-width: 20rem;
+        margin: 0 auto;
+    }
+
+    #mission_mainContent2 {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
 }

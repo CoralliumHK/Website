@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-
+<html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="robots" content="noarchive">
 <meta name="color-scheme" content="light dark">
 <link href="stylesheets/mainStyle.css" rel="stylesheet">
@@ -15,7 +16,7 @@
 <body>
 <div id="topbar">
     <div id="topbar_frame_left">
-        <button id="config_menu" class="navButton nothomeButtom" onclick="configclick_menu()">☰</button>
+        <button id="config_menu" class="navButton nothomeButton" aria-label="Toggle navigation menu" aria-expanded="false" onclick="configclick_menu()">☰</button>
     </div>
     <div id="topbar_frame">
         <button id="nav_mission" class="navButton nothomeButton" onclick="navclick_mission()"></button>
@@ -29,33 +30,36 @@
         <button id="nav_news" class="navButton nothomeButton" onclick="navclick_news()"></button>
     </div>
     <div id="topbar_frame_right">
-        <button id="config_lang" class="navButton nothomeBu 
-        tton" onclick="configclick_lang()"></button>
+        <button id="config_lang" class="navButton nothomeButton" aria-label="Switch language" onclick="configclick_lang()"></button>
     </div>
 </div>
 
 <div id="contents_frame">
     <div id="page_home" class="contentspage home">
         <div id="home_topBackgroundFrame">
-            <h1 style="font-size: 2vw;" class="default_text">YCIS-HK</h1>
+            <h1 id="home_schoolHeading" class="default_text">YCIS-HK</h1>
             <img src="media/homePage/coralliumLogo.jpg" id="home_pageHeadingImg" alt="CORALLIUM">
         </div>
         <!-- <img src="homePage/homeBackground.jpg" id="home_coralTransition"> -->
         <div id="home_mainContentBackgroundFrame">
             <div id="home_mainContent1" class="default_margins">
                 <img id="home_mainContent1Image" src="media/placeholdercontent/imgportrait.jpg">
-                <h1 id="home_mainContent1Heading" class="title_text_1"></h1>
-                <p class="default_text" id="home_mainContent1Text1"></p>
-                <p class="default_text" id="home_mainContent1Text2"></p>
+                <div class="content_text_col">
+                    <h1 id="home_mainContent1Heading" class="title_text_1"></h1>
+                    <p class="default_text" id="home_mainContent1Text1"></p>
+                    <p class="default_text" id="home_mainContent1Text2"></p>
+                </div>
             </div>
             <div id="home_mainContent2" class="default_margins">
                 <div id="home_mainContent2ImagesFrame">
                     <img id="home_mainContent2TopImage" src="media/placeholdercontent/imglandscape.jpg">
                     <img id="home_mainContent2BottomImage" src="media/placeholdercontent/imglandscape.jpg">
                 </div>
-                <h1 id="home_mainContent2Heading" class="title_text_1"></h1>
-                <p class="default_text" id="home_mainContent2Text1"></p>
-                <p class="default_text" id="home_mainContent2Text2"></p>
+                <div class="content_text_col">
+                    <h1 id="home_mainContent2Heading" class="title_text_1"></h1>
+                    <p class="default_text" id="home_mainContent2Text1"></p>
+                    <p class="default_text" id="home_mainContent2Text2"></p>
+                </div>
             </div>
             <div id="home_mainContent3" class="default_margins">
                 <img id="home_mainContent3Image" src="media/placeholdercontent/imglandscape.jpg">
@@ -71,22 +75,24 @@
         <h1 id="mission_mainContent1Heading" class="mission_mainHeadings title_text_1"></h1>
         <div id="mission_mainContent1" class="default_margins">
             <img id="mission_mainContent1Image" src="media/placeholdercontent/imgportrait.jpg">
-            <p class="default_text" id="mission_mainContent1Text"></p>
+            <div class="content_text_col">
+                <p class="default_text" id="mission_mainContent1Text"></p>
+            </div>
         </div>
         <h1 id="mission_mainContent2Heading" class="mission_mainHeadings title_text_1"></h1>
         <div id="mission_mainContent2" class="default_margins">
-            <div>
-                <h2 id="mission_subheading1" class="mission_subheadings title_text_2"></h1>
+            <div class="mission_approachCard">
+                <h2 id="mission_subheading1" class="mission_subheadings title_text_2"></h2>
                 <img id="mission_mainContent2Image1" src="media/placeholdercontent/imglandscape.jpg">
                 <p class="default_text" id="mission_mainContent2Text1"></p>
             </div>
-            <div>
-                <h2 id="mission_subheading2" class="mission_subheadings title_text_2"></h1>
+            <div class="mission_approachCard">
+                <h2 id="mission_subheading2" class="mission_subheadings title_text_2"></h2>
                 <img id="mission_mainContent2Image2" src="media/placeholdercontent/imglandscape.jpg">
                 <p class="default_text" id="mission_mainContent2Text2"></p>
             </div>
-            <div>
-                <h2 id="mission_subheading3" class="mission_subheadings title_text_2"></h1>
+            <div class="mission_approachCard">
+                <h2 id="mission_subheading3" class="mission_subheadings title_text_2"></h2>
                 <img id="mission_mainContent2Image3" src="media/placeholdercontent/imglandscape.jpg">
                 <p class="default_text" id="mission_mainContent2Text3"></p>
             </div>
@@ -95,8 +101,8 @@
 
     <div id="page_members" class="contentspage nothome">
         <img id="membersimg" src="media/membersPage/leadership team.jpg" alt="Corallium leadership team members">
-        <p style="font-size: larger; margin-bottom: 20px;" id="members_photoSubheading">Corallium Leadership Team</p>
-        <div style="font-size: large;">
+        <p class="title_text_2" id="members_photoSubheading">Corallium Leadership Team</p>
+        <div id="members_leadershipList">
             <h1 id="members_lead1" class="title_text_1"></h1>
             <p class="default_text">LING Kai Chun Kaden</p>
             <h2 id="members_lead2" class="title_text_2"></h2>
@@ -130,7 +136,7 @@
             <p id="recruitment_text2" class="default_text"></p>
         </div>
     </div>
-    
+
     <div id="page_news" class="contentspage nothome">
         <h1 class="title_text_1" id="news_title"></h1>
         <div id="news_contentFrame" class="default_margins"></div>
@@ -142,3 +148,4 @@
 <script src="scripts/languages.js" defer></script>
 <script src="scripts/navigation.js" defer></script>
 </body>
+</html>
