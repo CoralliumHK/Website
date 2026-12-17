@@ -100,7 +100,12 @@ This is data for `languages.js` for the news page to load each news article. The
         english: "english main body text",
         tradChinese: "traditional chinese main body text",
         simpChinese: "simplified chinese main body text"
-    }
+    },
+    photos: [
+        "photo 1 link or relative path (displayed as a top banner; resizes automatically for multiple photos)",
+        "photo 2 link or relative path (optional)"
+    ],
+    instagram: "instagram embed html, or null"
 },
 ```
 
@@ -118,7 +123,12 @@ So, an example is:
         english: "Main body text",
         tradChinese: "新聞條目的正文",
         simpChinese: "新闻条目的正文"
-    }
+    },
+    photos: [
+        "media/newsPage/banner1.jpg",
+        "media/newsPage/banner2.jpg"
+    ],
+    instagram: null
 },
 
 ```

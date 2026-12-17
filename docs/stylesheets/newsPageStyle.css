@@ -17,11 +17,33 @@
     position: relative;
     margin: 10px 0 35px 0;
     width: 85vw;
-    padding: 10px 0px 10px 0px;
+    padding: 0px;
     background-color: var(--colors-news-main);
     /* width: 90%; */
     border: 20px;
     border-radius: 10px;
+    overflow: hidden;
+}
+
+.news_bannerFrame {
+    display: flex;
+    width: 100%;
+    height: clamp(160px, 25vw, 360px);
+    overflow: hidden;
+}
+
+.news_bannerPhoto {
+    display: block;
+    flex: 1 1 0;
+    min-width: 0;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.news_entryContent {
+    position: relative;
+    padding: 10px 0px 10px 0px;
 }
 
 .news_entryDate {
